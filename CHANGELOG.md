@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.1 — 2026-12-27
+- **작업 폴더의 파이썬 파일을 첫 실행 설정이 실행하던 문제 수정.** `setup.sh`가 파이썬을 `-I -X utf8`로 띄워 작업 폴더의 `json.py` 같은 파일을 부르지 않는다.
+
 ## 1.7.0 — 2026-11-23
 - **Same skills now run in Codex too.** (Codex에서도 같은 스킬로 동작) The `/git-teacher` entry logic moved into a new `git-teacher` skill (command is now a thin wrapper), every question-asking skill has a Claude Code / Codex run-environment block, and `skills/git-teacher-help/references/codex.md` documents the Codex question tools and fallbacks. Claude Code behavior is unchanged.
 
